@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baracode Studio - Digitalisasi UMKM</title>
+  <link rel="icon" type="image/png" href="logos.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand">
+      <img src="logos.png" alt="Logo Baracode Studio" class="logo-baracode">
+      <span>Baracode Studio</span>
+    </a>
+    <nav>
+      <a href="layanan.html">Layanan</a>
+      <a href="#harga">Harga</a>
+      <a href="#tim">Tim</a>
+      <a href="#pesan">Pesan</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Usahamu online, tanpa ribet</h1>
+      <p>Digitalisasi UMKM di Tasikmalaya. Cukup kirim data usaha dan foto produk, sisanya kami kerjakan.</p>
+      <a href="#pesan" class="btn">Pesan sekarang</a>
+    </div>
+    <img src="logos.png" alt="Logo Baracode Studio">
+  </section>
+
+  <section id="layanan">
+    <h2>Layanan kami</h2>
+    <div class="grid">
+      <div class="card"><h3>Website Profil Usaha &amp; Landing Page</h3><p><b>Rp300.000</b></p><p>Halaman online rapi dan responsif untuk menampilkan produk, menu, dan informasi usahamu.</p></div>
+      <div class="card"><h3>Pendaftaran Google Maps</h3><p><b>Rp50.000</b></p><p>Daftar &amp; verifikasi Google Business Profile agar usahamu mudah ditemukan pelanggan di sekitar lokasi.</p></div>
+      <div class="card"><h3>QRIS Resmi</h3><p><b>Rp50.000</b></p><p>Aktivasi merchant QRIS resmi untuk menerima pembayaran nontunai dari pelanggan.</p></div>
+      <div class="card"><h3>Shopee Food</h3><p><b>Rp50.000</b></p><p>Aktivasi merchant Shopee Food agar usahamu bisa menerima pesan-antar makanan.</p></div>
+      <div class="card"><h3>Desain Promosi</h3><p><b>Rp50.000</b></p><p>Design Kit visual siap pakai untuk media sosial, plus layanan logo, X-Banner, dan label kemasan.</p></div>
+      <div class="card"><h3>E-Katalog</h3><p><b>Rp50.000</b></p><p>Katalog produk digital yang mudah dibagikan ke pelanggan lewat WhatsApp dan media sosial.</p></div>
+    </div>
+  </section>
+
+  <section id="harga">
+    <h2>Paket &amp; harga</h2>
+    <div class="grid">
+      <div class="card dark">
+        <h3>Paket Express</h3>
+        <p class="price">Rp550.000</p>
+        <p>Semua layanan di atas dalam satu paket.<br>Selesai 3-7 hari kerja.<br>Konsultasi awal gratis.<br>Garansi tautan aktif &amp; revisi minor.</p>
+      </div>
+      <div class="card">
+        <h3>Layanan tambahan</h3>
+        <ul>
+          <li>Hosting 1 tahun: <b>Rp600.000</b></li>
+          <li>Cetak banner: <b>Rp55.000 - Rp150.000</b></li>
+          <li>Label/stiker kemasan: <b>Rp500/buah</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cara kerja</h2>
+    <ol class="grid steps">
+      <li class="card"><h3>1. Konsultasi</h3><p>Diskusi kebutuhan usaha, gratis.</p></li>
+      <li class="card"><h3>2. Kirim data</h3><p>Info toko dan foto produk lewat WhatsApp.</p></li>
+      <li class="card"><h3>3. Pengerjaan</h3><p>Tim mengerjakan website, akun, dan desain.</p></li>
+      <li class="card"><h3>4. Serah terima</h3><p>Siap dipakai, kami bantu pengenalannya.</p></li>
+    </ol>
+  </section>
+
+  <section id="tim">
+    <h2>Tim kami</h2>
+    <p>Mahasiswa Sistem Informasi Universitas BSI Kampus Tasikmalaya.</p>
+    <div class="grid">
+      <div class="card"><h3>Daniella Juliani H</h3><p>Project Manager</p></div>
+      <div class="card"><h3>Bagas Yusdhya H</h3><p>Web Developer</p></div>
+      <div class="card"><h3>Lutfi Muzaky Arif</h3><p>Graphic Designer</p></div>
+      <div class="card"><h3>Akbar Fhadila</h3><p>Operations &amp; Finance</p></div>
+    </div>
+  </section>
+
+  <section id="pesan">
+    <h2>Form pemesanan</h2>
+    <form id="formPesan" class="card">
+      <label>Nama pemilik
+        <input name="nama" required maxlength="60">
+      </label>
+      <label>Nama usaha
+        <input name="usaha" required maxlength="60">
+      </label>
+      <label>Nomor WhatsApp
+        <input name="wa" type="tel" required pattern="[0-9+ \-]{9,18}" placeholder="08xxxxxxxxxx">
+      </label>
+      <label>Jenis usaha
+        <select name="jenis">
+          <option>Kuliner</option>
+          <option>Retail / Kelontong</option>
+          <option>Home Industry</option>
+          <option>Tenant Mahasiswa</option>
+          <option>Lainnya</option>
+        </select>
+      </label>
+      <label>Pilihan
+        <select name="paket">
+          <option>Paket Express (Rp550.000)</option>
+          <option>Website Profil Usaha &amp; Landing Page (Rp300.000)</option>
+          <option>Pendaftaran Google Maps (Rp50.000)</option>
+          <option>QRIS Resmi (Rp50.000)</option>
+          <option>Shopee Food (Rp50.000)</option>
+          <option>Desain Promosi (Rp50.000)</option>
+          <option>E-Katalog (Rp50.000)</option>
+          <option>Konsultasi gratis dulu</option>
+        </select>
+      </label>
+      <label>Catatan (boleh kosong)
+        <textarea name="catatan" rows="3" maxlength="300"></textarea>
+      </label>
+      <button type="submit" class="btn">Kirim pesanan</button>
+      <p id="pesanStatus" role="status"></p>
+      <a id="linkWa" class="btn wa" target="_blank" rel="noopener" hidden>Lanjutkan ke WhatsApp</a>
+    </form>
+  </section>
+
+  <footer>
+    <p>WhatsApp: <a href="https://wa.me/6282219364322">+62 822-1936-4322</a> · Instagram: @baracode_studio01</p>
+    <p>Jl. PGRI Barat, Lengkongsari, Tawang, Tasikmalaya, Jawa Barat 46111</p>
+    <p><a href="admin.html">Halaman admin</a></p>
+  </footer>
+
+  <script src="db.js"></script>
+  <script src="app.js"></script>
+  <script>
+    const pilih = new URLSearchParams(location.search).get("pilih");
+    const select = document.querySelector('select[name="paket"]');
+    const cocok = [...select.options].find((o) => o.text.startsWith(pilih + " ("));
+    if (pilih && cocok) cocok.defaultSelected = cocok.selected = true;
+  </script>
+</body>
+</html>

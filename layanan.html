@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog - Baracode Studio</title>
+  <link rel="icon" type="image/png" href="logos.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    #cari { margin: 16px 0; background: #fff; }
+    .katalog { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
+    .produk { background: #fff; border: 1px solid #e5e1d8; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+    .gambar { height: 140px; border-radius: 8px; background: var(--krem); display: grid; place-items: center; font-size: 64px; }
+    .harga { color: var(--orange); font-weight: bold; }
+    .chat { margin-top: auto; background: #25d366; color: #fff; text-align: center; padding: 8px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="brand">
+      <img src="logos.png" alt="Logo Baracode Studio" class="logo-baracode">
+      <span>Baracode Studio</span>
+    </a>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="layanan.html">Katalog</a>
+      <a href="index.html#tim">Tim</a>
+      <a href="index.html#pesan">Pesan</a>
+    </nav>
+  </header>
+
+  <section>
+    <h1>Katalog Layanan</h1>
+    <input id="cari" type="search" placeholder="Cari layanan...">
+    <div class="katalog" id="katalog"></div>
+    <p id="kosong" hidden>Layanan tidak ditemukan.</p>
+  </section>
+
+  <footer>
+    <p>WhatsApp: <a href="https://wa.me/6282219364322">+62 822-1936-4322</a> · Instagram: @baracode_studio01</p>
+  </footer>
+
+  <script>
+    const layanan = [
+      ["🌐", "Website Profil Usaha & Landing Page", "Rp300.000"],
+      ["📍", "Pendaftaran Google Maps", "Rp50.000"],
+      ["📱", "QRIS Resmi", "Rp50.000"],
+      ["🛍️", "Shopee Food", "Rp50.000"],
+      ["🎨", "Desain Promosi", "Rp50.000"],
+      ["📖", "E-Katalog", "Rp50.000"],
+      ["🔥", "Paket Express (semua layanan)", "Rp550.000"],
+    ];
+    const katalog = document.getElementById("katalog");
+    katalog.innerHTML = layanan.map(([ikon, nama, harga]) => `
+      <div class="produk">
+        <div class="gambar">${ikon}</div>
+        <h3>${nama}</h3>
+        <p class="harga">${harga}</p>
+        <a class="chat" target="_blank" rel="noopener"
+           href="https://wa.me/6282219364322?text=${encodeURIComponent(`Halo Baracode Studio, saya mau pesan ${nama} (${harga})`)}">Chat</a>
+      </div>`).join("");
+
+    document.getElementById("cari").oninput = (e) => {
+      let ada = 0;
+      for (const kartu of katalog.children) {
+        kartu.hidden = !kartu.querySelector("h3").textContent.toLowerCase().includes(e.target.value.toLowerCase());
+        if (!kartu.hidden) ada++;
+      }
+      document.getElementById("kosong").hidden = ada > 0;
+    };
+  </script>
+</body>
+</html>
